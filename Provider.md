@@ -1,9 +1,2 @@
-- username: string
-- first_name: string
-- last_name: string
-- profession: string
-- category: string
-- phone: number
-- adress: string
-- profile_picture:
-- grade: float
+- professions: [Profession]
+- categories: [Category]
