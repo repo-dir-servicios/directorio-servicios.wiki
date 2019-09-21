@@ -1,0 +1,9 @@
+- **name**: *String*
+- **description**: *String*
+- **service_unit**: *ServiceUnit*
+- **price_per_unit**: *Number*
+- **featured_image**: *String*
+- **images**: *[String]*
+- **minimum_units**: *Number*
+- **provider**: *Provider*
+- **categories**: *[Category]*
