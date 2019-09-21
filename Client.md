@@ -1,9 +1,5 @@
-* **username**: *String*
-* **first_names**: *String*
-* **last_names**: *String*
-* **phone**: *Number*
-* **address**: *String*
-* **profile_picture**: *String*
+**extends [User](User)]**
+
 * **grades**: *[Grade]*
 * **requests**: *[Request]*
 * **contracts**: *[Contract]*
