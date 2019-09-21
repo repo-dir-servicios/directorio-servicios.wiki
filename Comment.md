@@ -1,5 +1,3 @@
-- **name**: client
-- **comment**: String
-- **date**: Date
-- **provider**: provider
-- **grade**: float
+- **author**: Client
+- **text**: String
+- **replies**: [Comment]
