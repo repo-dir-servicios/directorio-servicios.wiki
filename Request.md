@@ -1,8 +1,7 @@
-- **id_request**: *Number*
-- **user_name**: *String*
-- **description**: *String*
+- **client**: *Client*
+- **service**: *Service*
+- **notes**: *String*
 - **service_unit**: *ServiceUnit*
-- **price_per_unit**: *Number*
-- **provider_name**: *Provider*
+- **provider**: *Provider*
 - **location**: *String*
 - **payment_method**: *String*
