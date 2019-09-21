@@ -7,3 +7,5 @@
 - **minimum_units**: *Number*
 - **provider**: *Provider*
 - **categories**: *[Category]*
+- **comments**: *[Comment]*
+- **reviews**: *[Review]*
