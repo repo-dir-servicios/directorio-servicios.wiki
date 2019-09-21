@@ -1,0 +1,2 @@
+- **name**: String
+- **descripcion**: String
