@@ -1,6 +1,6 @@
 - **date**: *date*
 - **client**: *Client*
 - **service**: *Service*
-- **proveeder**: *Proveeder*
-- **serviceUnit**: *ServiceUnit*
-- **payment_methot** : *Payment_method*
+- **proveeder**: *[Proveeder]*
+- **serviceUnit**: *[ServiceUnit]*
+- **payment_methot** : *[Payment_method]*
