@@ -1,3 +1,5 @@
 - **author**: Client
 - **text**: String
 - **grade**: Float
+- **service**: Service
+- **provider**: Provider
