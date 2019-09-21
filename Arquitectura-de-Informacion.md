@@ -1,13 +1,14 @@
 ## Tipos de Contenido
 
-- Cliente
-- Proovedor
-- [Servicio](Servicio)
-- Solicitud
-- Contrato
-- Reseña
-- Comentario
-- Calificación
+- Client
+- Provider
+- [Service](Service)
+- Request
+- Contract
+- Review
+- Comment
+- Grade
+- ServiceUnit
 
 
 
