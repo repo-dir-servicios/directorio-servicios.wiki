@@ -6,3 +6,5 @@
 
 * **address**: *String*
 
+* **image**: *String*
+
