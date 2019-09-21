@@ -3,4 +3,7 @@
 - last_name: string
 - profession: string
 - category: string
+- phone: number
+- adress: string
+- profile_picture:
 - grade: float
