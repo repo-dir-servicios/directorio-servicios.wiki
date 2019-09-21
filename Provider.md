@@ -1,4 +1,5 @@
-**extends [User](User)**
+- **extends [User](User)**
+- **extends [ServiceUser](ServiceUser)**
 
 - professions: [Profession]
 - categories: [Category]
