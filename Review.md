@@ -1,0 +1,3 @@
+- **author**: Client
+- **text**: String
+- **grade**: Float
