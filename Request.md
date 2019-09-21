@@ -7,3 +7,4 @@
 - **start_date**: DateTime
 - **end_date**: DateTime
 - **payment_method**: *String*
+- **comments**: *[Comment]*
