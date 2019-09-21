@@ -10,6 +10,7 @@
 - [Grade](Grade)
 - [ServiceUnit](ServiceUnit)
 - [Role](Role)
+- [PaymentMethod](PaymentMethod)
 
 
 ## Taxonomía
