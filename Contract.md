@@ -1,4 +1,2 @@
-- **date**: *date*
-- **client**: *Client*
-- **service**: *Service*
-- **proveeder**: *Proveeder*
+- **request**: *Request*
+- **status**: *ContractStatus*
