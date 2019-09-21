@@ -1,5 +1,6 @@
 ## Tipos de Contenido
 
+- [User](User)
 - [Client](Client)
 - [Provider](Provider)
 - [Service](Service)
