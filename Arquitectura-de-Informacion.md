@@ -9,7 +9,7 @@
 - [Contract](Contract)
 - [Review](Review)
 - [Comment](Comment)
-- [Grade](Grade)
+
 - [ServiceUnit](ServiceUnit)
 - [Role](Role)
 - [PaymentMethod](PaymentMethod)
