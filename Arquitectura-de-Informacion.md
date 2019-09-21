@@ -2,7 +2,7 @@
 
 - Cliente
 - Proovedor
-- Servicio
+- [Servicio](Servicio)
 - Solicitud
 - Contrato
 - Reseña
