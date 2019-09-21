@@ -1,20 +1,20 @@
 ## Tipos de Contenido
 
-- Client
-- Provider
+- [Client](Client)
+- [Provider](Provider)
 - [Service](Service)
-- Request
-- Contract
-- Review
-- Comment
-- Grade
-- ServiceUnit
+- [Request](Request)
+- [Contract](Contract)
+- [Review](Review)
+- [Comment](Comment)
+- [Grade](Grade)
+- [ServiceUnit](ServiceUnit)
 
 
 
 ## Taxonomía
 
-- Categoría
+- [Category](Category)
 
 
 
