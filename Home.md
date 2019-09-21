@@ -1,1 +1,2 @@
 - [Documento de Proyecto](Documento-de-Proyecto)
+- [Arquitectura de Información](Arquitectura de Información)
