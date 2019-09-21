@@ -13,6 +13,7 @@
 - [ServiceUnit](ServiceUnit)
 - [Role](Role)
 - [PaymentMethod](PaymentMethod)
+- [ContractStatus](ContractStatus)
 
 
 ## Taxonomía
