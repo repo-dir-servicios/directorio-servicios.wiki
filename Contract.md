@@ -3,3 +3,4 @@
 - **service**: *Service*
 - **proveeder**: *Proveeder*
 - **serviceUnit**: *ServiceUnit*
+- ** payment_methot** : *Payment_method*
