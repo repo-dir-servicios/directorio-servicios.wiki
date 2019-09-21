@@ -2,5 +2,3 @@
 - **client**: *Client*
 - **service**: *Service*
 - **proveeder**: *Proveeder*
-- **serviceUnit**: *ServiceUnit*
-- **paymentMethod** : *PaymentMethod*
