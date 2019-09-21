@@ -4,4 +4,6 @@
 - **service_unit**: *ServiceUnit*
 - **provider**: *Provider*
 - **location**: *String*
+- **start_date**: DateTime
+- **end_date**: DateTime
 - **payment_method**: *String*
