@@ -1,5 +1,4 @@
 **extends [User](User)**
+**extends [ServiceUser](ServiceUser)**
 
-* **grades**: *[Grade]*
 * **requests**: *[Request]*
-* **contracts**: *[Contract]*
