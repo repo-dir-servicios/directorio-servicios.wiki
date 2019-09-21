@@ -4,3 +4,4 @@
 * **phone**: *Number*
 * **address**: *String*
 * **profile_picture**: *String*
+* **role**: *Role*
