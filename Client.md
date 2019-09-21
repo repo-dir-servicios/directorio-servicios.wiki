@@ -1,4 +1,4 @@
-**extends [User](User)**
-**extends [ServiceUser](ServiceUser)**
+- **extends [User](User)**
+- **extends [ServiceUser](ServiceUser)**
 
 * **requests**: *[Request]*
