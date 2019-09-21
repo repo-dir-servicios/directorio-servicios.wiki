@@ -1,4 +1,4 @@
-**extends [User](User)]**
+**extends [User](User)**
 
 * **grades**: *[Grade]*
 * **requests**: *[Request]*
