@@ -1,0 +1,4 @@
+- name: String
+- icon: String
+- description: String
+- subcategories: [Category]
